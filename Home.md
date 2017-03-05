@@ -9,7 +9,7 @@
 
 ### Description
 
-This Is Tool Downalod Vedio And All Playlist  Youtube
+This Is Tool Function Download Vedio And Playlist From Youtube 
 
 ### What You Need To Run Secript
 
